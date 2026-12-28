@@ -1,0 +1,14 @@
+model,method,file_bytes,percent_saved
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Original BF16,988097734,0.0
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Run-length encoding,1480907713,-49.87462
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Runs of exponents,1276713359,-29.20922
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Parquet dictionary,782663873,20.79084
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Parquet dictionary with Zstd,755655632,23.5242
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Zstd on original bytes,771032026,21.96804
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Zstd on two separate byte streams,696846974,29.47591
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Indexed exponent dictionary,749105425,24.18711
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Parquet dictionaries on separate fields,807672648,18.25984
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Parquet dictionaries and Zstd on separate fields,719339863,27.19952
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Zstd on separate fields,691680099,29.99882
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Huffman on separate fields,658400071,33.36691
+mlx-community/Qwen2.5-0.5B-Instruct-bf16,Smallest measured size per block (calculated),657567773,33.45114

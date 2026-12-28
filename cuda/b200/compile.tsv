@@ -1,0 +1,9 @@
+gate23	sg23-kernel.cu
+k106deep	k106deep-order.cu
+k139	k139-order.cu
+k139q	k139q-order.cu
+k23	k23.cu
+k65	k65-order.cu
+k70	k70-order.cu
+k77	k77-order.cu
+pack72	pack72.cu

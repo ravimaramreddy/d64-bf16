@@ -1,0 +1,115 @@
+{
+ "nvcc": [
+  "Cuda compilation tools, release 13.0, V13.0.88",
+  "Build cuda_13.0.r13.0/compiler.36424714_0"
+ ],
+ "libraries": {
+  "k106deep": {
+   "reference": {
+    "gate": "c9eef3d2ca96037c1d991ca9554a2142da2c17f34d36df58afb083512351b2fc"
+   },
+   "original": {
+    "gate": "c9eef3d2ca96037c1d991ca9554a2142da2c17f34d36df58afb083512351b2fc"
+   },
+   "method": "matched",
+   "flags": [
+    "nvcc",
+    "-O3",
+    "-std=c++17",
+    "-arch=native",
+    "--split-compile=4",
+    "-Xcompiler",
+    "-fPIC",
+    "-Xptxas=-v",
+    "-shared"
+   ],
+   "source": "4a0feb297f6e9ad7c5fbf760c0b7abcf18703d671de0d2e63a32589e758629f7"
+  },
+  "k139": {
+   "reference": {
+    "down": "30472f7df66a19be7fa53e0c3eb5ebdfef1ba9ba0d8ec18bbc6543058346d6f0"
+   },
+   "original": {
+    "down": "30472f7df66a19be7fa53e0c3eb5ebdfef1ba9ba0d8ec18bbc6543058346d6f0"
+   },
+   "method": "matched",
+   "flags": [
+    "nvcc",
+    "-O3",
+    "-std=c++17",
+    "-arch=native",
+    "--split-compile=4",
+    "-Xcompiler",
+    "-fPIC",
+    "-Xptxas=-v",
+    "-shared"
+   ],
+   "source": "bb5b9800d29a229f286c01b7f2ab733782f7e793fb297da18d35bcfb5a103a81"
+  },
+  "k139q": {
+   "reference": {
+    "qkv": "fffbb720f685018913cb1ba7a006bad710486eab984779deadf9d3dd1ba378b4"
+   },
+   "original": {
+    "qkv": "fffbb720f685018913cb1ba7a006bad710486eab984779deadf9d3dd1ba378b4"
+   },
+   "method": "matched",
+   "flags": [
+    "nvcc",
+    "-O3",
+    "-std=c++17",
+    "-arch=native",
+    "--split-compile=4",
+    "-Xcompiler",
+    "-fPIC",
+    "-Xptxas=-v",
+    "-shared"
+   ],
+   "source": "ab01045842e528be23cf365d5be0502ec45a5934ff7bd82d50384591fb923202"
+  },
+  "k70": {
+   "reference": {
+    "out": "37a4e09425e419e667b31d285afaba91f8646c58cf84ce5a816f42b9b1c5e723"
+   },
+   "original": {
+    "out": "37a4e09425e419e667b31d285afaba91f8646c58cf84ce5a816f42b9b1c5e723"
+   },
+   "method": "matched",
+   "flags": [
+    "nvcc",
+    "-O3",
+    "-std=c++17",
+    "-arch=native",
+    "--threads=1",
+    "--split-compile=5",
+    "--frandom-seed=11370",
+    "-Xcompiler",
+    "-fPIC",
+    "-Xptxas=-v",
+    "-shared"
+   ],
+   "source": "d7b9866e36b43a84b48213c137eb3ba7875bff58f99bbf8da9b0ed03ec3bb0d7"
+  },
+  "k77": {
+   "reference": {
+    "head": "62a4af7f5ba1cd5277ed986e80725eab98ce5d6cf9c23635b5f10831851e3be8"
+   },
+   "original": {
+    "head": "62a4af7f5ba1cd5277ed986e80725eab98ce5d6cf9c23635b5f10831851e3be8"
+   },
+   "method": "matched",
+   "flags": [
+    "nvcc",
+    "-O3",
+    "-std=c++17",
+    "-arch=native",
+    "--split-compile=4",
+    "-Xcompiler",
+    "-fPIC",
+    "-Xptxas=-v",
+    "-shared"
+   ],
+   "source": "e1ea2dfe608f00d834acec36547debe5729db19e707bcb884e7acde38a67ccc5"
+  }
+ }
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# These files must match the byte counts and hashes from the recorded builds.
+cuda/** -text
+benchmarks/*.csv -text

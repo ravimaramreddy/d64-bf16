@@ -1,0 +1,37 @@
+device,test_order,round,prompt,method,weight_bytes,prompt_tokens,timed_tokens_after_first,decode_seconds,tokens_s,tokens_match_bf16,scores_match_bf16
+M3 Ultra,Binade first,1,Technical writing,BF16,23532068352,64,128,4.6816728330013575,27.3406546,True,True
+M3 Ultra,Binade first,1,Fiction,BF16,23532068352,64,128,4.685045125006582,27.3209748,True,True
+M3 Ultra,Binade first,1,Code,BF16,23532068352,64,128,4.6843868750002,27.324814,True,True
+M3 Ultra,Binade first,2,Fiction,BF16,23532068352,64,128,4.6854460000031395,27.3186373,True,True
+M3 Ultra,Binade first,2,Code,BF16,23532068352,64,128,4.684692333001294,27.3230323,True,True
+M3 Ultra,Binade first,2,Technical writing,BF16,23532068352,64,128,4.685383542004274,27.3190015,True,True
+M3 Ultra,Binade first,1,Technical writing,Binade R4,17754255442,64,128,3.8695989999978337,33.0783629,True,True
+M3 Ultra,Binade first,1,Fiction,Binade R4,17754255442,64,128,3.8887979589926545,32.9150553,True,True
+M3 Ultra,Binade first,1,Code,Binade R4,17754255442,64,128,3.8954917090013623,32.8584963,True,True
+M3 Ultra,Binade first,2,Fiction,Binade R4,17754255442,64,128,3.9072783750016242,32.7593756,True,True
+M3 Ultra,Binade first,2,Code,Binade R4,17754255442,64,128,3.90216875000624,32.8022718,True,True
+M3 Ultra,Binade first,2,Technical writing,Binade R4,17754255442,64,128,3.9023891249962617,32.8004194,True,True
+M3 Ultra,D64 first,1,Technical writing,Binade R4,17754255442,64,128,3.8917571250058245,32.8900278,True,True
+M3 Ultra,D64 first,1,Fiction,Binade R4,17754255442,64,128,3.8887320829962846,32.9156129,True,True
+M3 Ultra,D64 first,1,Code,Binade R4,17754255442,64,128,3.881593833997613,32.9761447,True,True
+M3 Ultra,D64 first,2,Fiction,Binade R4,17754255442,64,128,3.8660076660016784,33.1090911,True,True
+M3 Ultra,D64 first,2,Code,Binade R4,17754255442,64,128,3.866123667001375,33.1080977,True,True
+M3 Ultra,D64 first,2,Technical writing,Binade R4,17754255442,64,128,3.8648732080037007,33.1188096,True,True
+M3 Ultra,Binade first,1,Technical writing,Binade R4 with selected launches,17754255442,64,128,3.9447282909968635,32.4483692,True,True
+M3 Ultra,Binade first,1,Fiction,Binade R4 with selected launches,17754255442,64,128,3.933551207999699,32.5405704,True,True
+M3 Ultra,Binade first,1,Code,Binade R4 with selected launches,17754255442,64,128,3.9345822500035865,32.5320433,True,True
+M3 Ultra,Binade first,2,Fiction,Binade R4 with selected launches,17754255442,64,128,3.935761166998418,32.5222986,True,True
+M3 Ultra,Binade first,2,Code,Binade R4 with selected launches,17754255442,64,128,3.9360547920077806,32.5198725,True,True
+M3 Ultra,Binade first,2,Technical writing,Binade R4 with selected launches,17754255442,64,128,3.9219905830104835,32.6364884,True,True
+M3 Ultra,Binade first,1,Technical writing,D64,17015930268,64,128,3.623939249999239,35.3206804,True,True
+M3 Ultra,Binade first,1,Fiction,D64,17015930268,64,128,3.62315258300805,35.3283493,True,True
+M3 Ultra,Binade first,1,Code,D64,17015930268,64,128,3.618458124998142,35.374183,True,True
+M3 Ultra,Binade first,2,Fiction,D64,17015930268,64,128,3.616198915988207,35.3962829,True,True
+M3 Ultra,Binade first,2,Code,D64,17015930268,64,128,3.611848916989402,35.4389131,True,True
+M3 Ultra,Binade first,2,Technical writing,D64,17015930268,64,128,3.61207887501223,35.436657,True,True
+M3 Ultra,D64 first,1,Technical writing,D64,17015930268,64,128,3.5499975839920808,36.0563626,True,True
+M3 Ultra,D64 first,1,Fiction,D64,17015930268,64,128,3.5452271249960177,36.10488,True,True
+M3 Ultra,D64 first,1,Code,D64,17015930268,64,128,3.544538417001604,36.1118952,True,True
+M3 Ultra,D64 first,2,Fiction,D64,17015930268,64,128,3.5427297499991255,36.1303314,True,True
+M3 Ultra,D64 first,2,Code,D64,17015930268,64,128,3.5480812909954693,36.0758363,True,True
+M3 Ultra,D64 first,2,Technical writing,D64,17015930268,64,128,3.5484827079926617,36.0717553,True,True
