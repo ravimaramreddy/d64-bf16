@@ -10,7 +10,7 @@ I ran the experiments on December 25 and 26, 2026. I used decimal GB and MB. For
 
 ## GPU memory and speed
 
-The BF16 text weights used 23,532,068,352 bytes. D64 used 16,982,842,392 bytes, including references, offsets and exception entries. The difference was 6,549,225,960 bytes. Dividing by the original size gives 27.83%.
+The [fixed-batch results](measurements.csv) include the size of the text weights for each method. The BF16 weights used 23,532,068,352 bytes. D64 used 16,982,842,392 bytes, including references, offsets and exception entries. The difference was 6,549,225,960 bytes. Dividing by the original size gives 27.83%.
 
 “Tuned BF16” means SGLang with the original weights and three changes. I combined attention operations with cache writes, combined addition with normalization and used a lookup table for GELU. D64 also changes the multiplication kernels. The timed D64 runs loaded extra kernels for selected prompt lengths. The two workers can also handle small batches differently. The measurements include both the cost of unpacking and the benefit of reading fewer bytes.
 
@@ -36,7 +36,7 @@ For each H100 workload, both methods returned the same number of tokens. Divide 
 | [Exponents](exponents.csv) | Counts of BF16 bit patterns and exponent fields across Gemma’s matrices. These counts exclude the vectors. |
 | [File sizes](file-sizes.csv) | Compression tests on Qwen2.5 0.5B Instruct. The last row is a calculated size. These tests measured storage only. |
 
-The Mac comparison used [Binade R4](https://github.com/GuyShafir/binade/tree/b8a0afa207627244997388a7012759f17469545b) and an earlier D64 format. That version always chose the largest exponent in each block. It took 17.016 GB. Trying six references later reduced this to 16.983 GB.
+The Mac comparison used [Binade R4](https://github.com/GuyShafir/binade/tree/b8a0afa207627244997388a7012759f17469545b#how-it-works) and an earlier D64 format. That version always chose the largest exponent in each block. It took 17.016 GB. Trying six references later reduced this to 16.983 GB.
 
 I timed three prompts in both orders. For each format, I divided 1,536 output tokens by the total time over 12 runs. I used the faster default Binade settings. The six rows for alternative launch settings are separate.
 

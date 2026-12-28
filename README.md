@@ -14,7 +14,7 @@ cd d64-bf16
 bash check.sh
 ```
 
-The [C example](reference/roundtrip.c) packs and restores 1,024 values, including two groups that need exceptions. It prints the first four. The script also checks both CUDA source lists and [recalculates the benchmark results](benchmarks/check.py). After cloning, you can run all checks offline without a GPU or model download.
+The [C example](reference/roundtrip.c#L8-L30) packs and restores 1,024 values, including two groups that need exceptions. It prints the first four. The script also checks both CUDA source lists and [recalculates the main comparisons](benchmarks/README.md). After cloning, you can run all checks offline without a GPU or model download.
 
 | Original BF16 bits in hex | Exponent field | Difference from 121 | Restored bits |
 | --- | ---: | ---: | --- |
@@ -55,7 +55,7 @@ I sent eight 64-token prompts together and generated 129 tokens per request. The
 
 The H100 gained 10.2% to 28.1% across [eight workloads](benchmarks/h100-workloads.csv). The B200 saved the same memory and finished the fixed batch about 1.12 ms later. Different kernels and different memory speeds can change the result.
 
-The [benchmark guide](benchmarks/README.md) covers the controls, the Mac comparison with Binade R4 and the timing data. You can run the D64 worker and check the published measurements. The other servers and the Mac GPU code are outside the scope of this release.
+The [benchmark guide](benchmarks/README.md#gpu-memory-and-speed) explains the controls and links to the original measurements. It also covers the [Mac comparison with Binade R4](benchmarks/README.md#mac-and-file-experiments). You can run the D64 worker and check the published measurements. The other servers and the Mac GPU code are outside the scope of this release.
 
 ## Run the GPU worker
 
@@ -70,7 +70,7 @@ I used Ubuntu 24.04, driver 580.196.07 and the CUDA 13.0 toolkit. Install Bash, 
 
 The build pins SGLang 1.0.1 and PyTorch 2.15.0. SGLang reported a compatibility warning. The PyTorch package used CUDA 13.2 and SGLang listed CUDA 13.4 for its tests. Check the numerical results again after changing any component.
 
-Review the [Gemma model terms](https://huggingface.co/mlx-community/gemma-3-12b-it-bf16) before downloading the [pinned checkpoint](https://huggingface.co/mlx-community/gemma-3-12b-it-bf16/tree/b8b9b412cb795bd6115fdce8c9a0ef0d1664db3a). The first build needs network access for packages and weights. The repository contains source code and small test inputs. The build downloads the weights separately.
+Review the [Gemma terms of use](https://gemma.ai/resources/terms/) before downloading the [pinned checkpoint](https://huggingface.co/mlx-community/gemma-3-12b-it-bf16/tree/b8b9b412cb795bd6115fdce8c9a0ef0d1664db3a). The first build needs network access for packages and weights. The repository contains source code and small test inputs. The build downloads the weights separately.
 
 Run these commands from the repository root. For a B200, change the first command to `cd cuda/b200`.
 
@@ -102,9 +102,9 @@ Finish the base build first. Return to the repository root. Use the command for 
 | H100 | `bash cuda/benchmark.sh h100` |
 | B200 | `bash cuda/benchmark.sh b200` |
 
-The [launcher](cuda/benchmark.sh) installs and checks the short-prompt kernels on the first run. The ordinary `build86.sh run` command continues to use the base worker.
+The [benchmark script](cuda/benchmark.sh#L5-L38) installs and checks the short-prompt kernels on the first run. The ordinary `build86.sh run` command continues to use the base worker.
 
-The [timing program](cuda/verify157.py) starts once for each prompt order. The [test](cuda/h100/cases11.py#L29-L79) warms up each worker and times eight batches per process. Each run checks the generated token IDs and score checksums against saved BF16 results.
+The [timing program](cuda/verify157.py#L17-L39) starts once for each prompt order. The [batch timing loop](cuda/h100/cases11.py#L29-L79) warms up each worker and times eight batches per process. Each run checks the generated token IDs and score checksums against saved BF16 results.
 
 Look for two `VERIFIED157` lines and the rate for 16,512 output tokens. Each total includes the time to process the prompts. The script saves the two local reports as `bench157-*.json` in the GPU’s runtime directory. Copy them elsewhere before repeating the test.
 
